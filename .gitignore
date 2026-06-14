@@ -1,0 +1,19 @@
+# Compiled class files
+*.class
+
+# Data files generated at runtime
+students.csv
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Build output
+build/
+target/
+bin/
+
+# OS files
+Thumbs.db
+.DS_Store
